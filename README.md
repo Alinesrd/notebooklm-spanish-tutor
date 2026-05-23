@@ -168,6 +168,11 @@ Além disso, a experiência permitiu explorar o uso da Inteligência Artificial 
 - GitHub
 
 ---
+#  Demonstração
+
+![NotebookLM](2.png)
+
+---
 
 #  Autora
 
